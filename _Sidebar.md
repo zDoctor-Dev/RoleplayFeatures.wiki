@@ -1,13 +1,13 @@
-##Getting started
+## Getting started
   * Features
   * Installation
   * Commands & Permissions
-##Configuration
+## Configuration
   * Messages
   * Items
   * Settings
   * Permissions
-##Developer API
+## Developer API
   * Usage
   * API Methods
   * Events
