@@ -1,7 +1,7 @@
 ## Getting started
-  * Features
-  * Installation
-  * Commands & Permissions
+  * [Features](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Features)
+  * [Installation](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Installation)
+  * [Commands & Permissions](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Commands&Permissions)
 ## Configuration
   * Messages
   * Items
