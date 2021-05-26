@@ -5,7 +5,7 @@
 * Receipt
 * Invsee
 * Emergency Calls
-  1. Police
-  2. Ambulance
+  >  Police
+  >  Ambulance
 * Mask
 * Handcuffs
