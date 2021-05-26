@@ -1,13 +1,12 @@
 ## Getting started
   * [Features](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Features)
   * [Installation](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Installation)
-  * [Commands & Permissions](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Commands&Permissions)
 ## Configuration
-  * Messages
-  * Items
-  * Settings
-  * Permissions
+  * [Messages]((https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Messages))
+  * [Items]((https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Items))
+  * [Settings]((https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Settings))
+  * [Permissions]((https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Permissions))
 ## Developer API
-  * Usage
-  * API Methods
-  * Events
+  * [Usage]((https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/API-usage))
+  * [API Methods]((https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/API-methods))
+  * [Events]((https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/API-events))
