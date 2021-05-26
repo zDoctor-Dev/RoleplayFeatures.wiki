@@ -6,6 +6,7 @@
   * [Items](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Items)
   * [Settings](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Settings)
   * [Permissions](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Permissions)
+  * [PelaceholderAPI](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/PlaceholderAPI)
 ## Developer API
   * [Usage](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/API-usage)
   * [API Methods](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/API-methods)
