@@ -1,13 +1,13 @@
 # Plugin Features
 
 ## Content
-* Invsee
-* Receipt
-* Emergency Calls
-  *  Police
-  *  Ambulance
-* Mask
-* Handcuffs
+* [Invsee](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Features#invsee)
+* [Receipt](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Features#receipt)
+* [Emergency Calls](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Features#police)
+  *  [Police](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Features#police)
+  *  [Ambulance](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Features#ambulance)
+* [Mask](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Features#mask)
+* [Handcuffs](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Features#handcuffs)
 
 
 ### INVSEE
