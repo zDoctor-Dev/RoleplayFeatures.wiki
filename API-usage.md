@@ -19,7 +19,7 @@ Maven:
 	<dependency>
 	    <groupId>com.github.zDoctor-Dev</groupId>
 	    <artifactId>RoleplayFeatures</artifactId>
-	    <version>1.0.0</version>
+	    <version>1.0.4</version>
 	</dependency>
 </dependencies>
 ```
@@ -35,7 +35,7 @@ allprojects {
 ```
 ```Gradle
 dependencies {
-        implementation 'com.github.zDoctor-Dev:RoleplayFeatures:1.0.0'
+        implementation 'com.github.zDoctor-Dev:RoleplayFeatures:1.0.4'
 }
 ```
 
