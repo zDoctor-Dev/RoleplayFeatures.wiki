@@ -8,7 +8,8 @@
   *  [Ambulance](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Features#ambulance)
 * [Mask](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Features#mask)
 * [Handcuffs](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Features#handcuffs)
-
+* [Age](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Features#age)
+* [Gender](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/Features#gender)
 
 ### INVSEE
 
@@ -92,3 +93,25 @@ Mask action can be `slowness` or `nothing`. Slowness just gives slowness to the 
 Default command  | Default Permission
 ------------- | -------------
 `mask`  | `rf.mask`
+
+### AGE
+
+` Usage: /<command>`
+
+Age lets you set an age that can be visible using placeholders
+
+The [developer API](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/API-usage) has custom methods and events for it.
+Default command  | Default Permission
+------------- | -------------
+`age`  | `rf.age`
+
+### GENDER
+
+` Usage: /<command>`
+
+Gender lets you set a gender that can be visible using placeholders
+
+The [developer API](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/API-usage) has custom methods and events for it.
+Default command  | Default Permission
+------------- | -------------
+`gender`  | `rf.gender`
