@@ -8,13 +8,13 @@ The plugin has various events you can use in your plugin.
 These are the events:
 | Method | Called when | Methods
 | ------------- | ------------------------------ | ------------------------------
-| `AmbulanceCallEvent`      | Event called  when the player calls an ambulance using the ambulance feature |`getPlayer()`|
-| `PoliceCallEvent`      | Event called  when the player calls the police using the police feature | `getPlayer()` |
-| `ReceiptGivenEvent`      | Event called  when the player makes a receipt to someone | `getFromPlayer()` `getToPlayer()` `getMoney()` `getItems()` |
-| `InvseeOpenEvent`      | Event called  when the player opens the inventory of another player | `getPlayerViewer()` `getPlayerViewed()` `getInventory()` |
+| `AmbulanceCallEvent`      | Event called when the player calls an ambulance using the ambulance feature |`getPlayer()`|
+| `PoliceCallEvent`      | Event called when the player calls the police using the police feature | `getPlayer()` |
+| `ReceiptGivenEvent`      | Event called when the player makes a receipt to someone | `getFromPlayer()` `getToPlayer()` `getMoney()` `getItems()` |
+| `InvseeOpenEvent`      | Event called when the player opens the inventory of another player | `getPlayerViewer()` `getPlayerViewed()` `getInventory()` |
+| `GenderSetEvent`      | Event called when a player sets his gender | `getPlayer()` `getGender()`|
+| `AgeSetEvent`      | Event called when a player sets his age | `getPlayer()` `getAge()`|
 
-
-To see available events, go to the [events page](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/API-events).
 
 ### Usage
 
