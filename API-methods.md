@@ -38,5 +38,6 @@ These are the methods:
 | `getGender(String player)`| Returns the gender of a player |     |
 | `setAge(String player, Integer age)`| Sets the age of a player |     |
 | `setGender(String player, Integer age)`| Sets the gender of a player |     |
+| `hasMask(Player player)`| Returns if the player has the mask |     |
 
 To see available events, go to the [events page](https://github.com/zDoctor-Dev/RoleplayFeatures/wiki/API-events).
