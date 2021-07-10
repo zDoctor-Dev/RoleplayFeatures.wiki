@@ -76,6 +76,7 @@ Mask is just the command that gives you the mask item.
 ***Masks work only if [TAB](https://www.spigotmc.org/resources/tab-1-7-x-1-16-5-free-version.57806/) plugin is enabled on the server.***
 
 Right click with it in hand and it will go on your head. If you open your inventory and click on it, it will go back to your inventory.
+Note: Doesn't work with items like helmets and pumpkins
 
 Default command  | Default Permission
 ------------- | -------------
