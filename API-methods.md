@@ -22,6 +22,7 @@ These are the methods:
 | ------------- | ------------------------------ | ------------------------------ |
 | `Color(String string)`      | Returns the string with '&' color codes      |      |
 | `PlaceHolders(Player p, String string)`   | Returns the string with placeholders     | Only works if PAPI is enabled     |
+| `isFeatureEnabled(Feature feature)`| Returns if a feature is enabled |     |
 | `getConfigMessage(String path)`      | Returns the string from messages config section with color codes| |   
 | `getDisplayNameOfItem(String item)`| Returns the string display-name from items config section with color codes|     |
 | `getIDOfItem(String item)`| Returns the id of the item from config |     |
